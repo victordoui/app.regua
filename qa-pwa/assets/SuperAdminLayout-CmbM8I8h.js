@@ -1,1 +1,0 @@
-import{j as r}from"./vendor-utils-BPIYqgCB.js";import{L as s}from"./Layout-C12oBVIv.js";const e=({children:o})=>r.jsx(s,{children:r.jsx("div",{className:"page-container",children:o})});export{e as S};
