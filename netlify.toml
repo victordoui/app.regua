@@ -1,24 +1,9 @@
+# This branch only hosts the isolated mobile preview. Never publish it as production.
 [build]
-  command = "npm install && npm run build"
-  publish = "dist"
-
-[[redirects]]
-  from = "/s/*"
-  to = "/.netlify/functions/booking-share/:splat"
-  status = 200
-  force = true
-
-[[redirects]]
-  from = "/agendamento/*"
-  to = "https://yjuqixthmwgnzkjummaf.supabase.co/functions/v1/booking-share/:splat"
-  status = 200
-  force = true
-
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+  publish = "qa-pwa"
+  command = "test $CONTEXT = deploy-preview || test $CONTEXT = branch-deploy"
+  functions = "preview-functions"
 
 [build.environment]
-  NODE_VERSION = "18"
-  NPM_FLAGS = "--legacy-peer-deps"
+  NODE_VERSION = "22"
+  NPM_FLAGS = "--legacy-peer-deps --ignore-scripts"

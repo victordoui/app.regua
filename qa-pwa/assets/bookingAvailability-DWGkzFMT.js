@@ -1,0 +1,1 @@
+const i=e=>{const[o,n]=e.slice(0,5).split(":").map(Number);return(o||0)*60+(n||0)},c=(e,o,n,t)=>e<t&&o>n,m=(e,o,n,t,s=0)=>c(e,e+o+s,n,n+t+s),a=(e,o,n,t)=>{const s=new Date(e.getTime()+o*6e4);return e<new Date(t)&&s>new Date(n)};export{m as a,a as b,i as m};

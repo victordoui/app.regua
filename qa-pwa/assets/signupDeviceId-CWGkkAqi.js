@@ -1,0 +1,1 @@
+const e="vizzu-signup-device-id-v1",i=()=>{var n;if(typeof window>"u"||!((n=window.crypto)!=null&&n.randomUUID))return null;try{const t=window.localStorage.getItem(e);if(t)return t;const o=window.crypto.randomUUID();return window.localStorage.setItem(e,o),o}catch{return window.crypto.randomUUID()}};export{i as g};
