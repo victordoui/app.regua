@@ -1,1 +1,0 @@
-import{r as u}from"./vendor-utils-CvJlwzDE.js";import{d as m}from"./vendor-react-5ixcMtk6.js";function f(r,t,s=!0){const[e,a]=m();u.useEffect(()=>{if(!s||e.get("quick")!==r)return;const c=new URLSearchParams(e);c.delete("quick"),a(c,{replace:!0}),t()},[e,a,r,s,t])}export{f as u};

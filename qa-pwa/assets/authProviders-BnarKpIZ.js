@@ -1,1 +1,0 @@
-async function i(){var t;const s="https://vizzuqa.invalid",n="synthetic-only";try{const e=await fetch(`${s}/auth/v1/settings`,{headers:{apikey:n}});return e.ok?((t=(await e.json()).external)==null?void 0:t.google)===!0:!1}catch{return!1}}export{i};
